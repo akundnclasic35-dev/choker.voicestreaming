@@ -1,40 +1,1247 @@
-<!doctype html>
-<html lang="id">
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Download Choker Voice Streaming</title>
-  <meta http-equiv="refresh" content="0;url=https://github.com/akundnclasic35-dev/choker-releases/releases/latest/download/app-arm64-v8a-release.apk">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choker — Download APK Resmi (Android)</title>
+  <meta name="description" content="Download aplikasi Choker APK versi terbaru untuk Android (com.choker.app). Ruang voice chat real-time, mini-game Fruit Machine, galeri gift, dan sistem couple & cabin." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+
   <style>
-    body {
-      margin: 0; font-family: system-ui, -apple-system, sans-serif;
-      background: #0b1424; color: #eef4fc;
-      display: flex; align-items: center; justify-content: center; min-height: 100vh;
+    :root {
+      --bg-white: #FFFFFF;
+      --bg-ice: #F8FAFC;
+      --bg-blue-slate: #E2E8F0;
+      --bg-cool-gray: #CBD5E1;
+      --text-primary: #0F172A;
+      --text-secondary: #475569;
+      --surface-glass: rgba(255, 255, 255, 0.78);
+      --border-glass: rgba(148, 163, 184, 0.34);
     }
-    .card {
-      max-width: 360px; margin: 20px; padding: 24px; border-radius: 20px;
-      background: #132238; border: 1px solid rgba(127, 179, 232, 0.25); text-align: center;
+
+    * {
+      box-sizing: border-box;
     }
-    h1 { font-size: 20px; margin: 0 0 8px; }
-    p { font-size: 13px; color: #b6c8de; line-height: 1.5; margin: 0 0 18px; }
-    .btn {
-      display: block; padding: 12px 16px; border-radius: 12px;
-      background: #3e7cb8; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px;
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      margin: 0;
+      background-color: var(--bg-white);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
     }
-    .sub {
-      display: block; margin-top: 12px; font-size: 12px; color: #8fb3d9; text-decoration: underline;
+
+    /* Bright White -> Ice Blue-Slate -> Soft Cool Gray Multi-Stop Gradient */
+    .choker-light-canvas {
+      background:
+        radial-gradient(circle at 10% 6%, rgba(186, 230, 253, 0.48) 0%, transparent 42%),
+        radial-gradient(circle at 90% 18%, rgba(203, 213, 225, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 20% 72%, rgba(226, 232, 240, 0.65) 0%, transparent 50%),
+        linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 34%, #E2E8F0 72%, #CBD5E1 100%);
+    }
+
+    /* Frosted Light Glassmorphism (.glass) modeled after Voice-App-Home-Premium */
+    .glass {
+      background: var(--surface-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-glass);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.92),
+        0 18px 40px rgba(15, 23, 42, 0.06);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .glass-card-hover:hover {
+      border-color: rgba(2, 132, 199, 0.38);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.95),
+        0 22px 44px rgba(15, 23, 42, 0.09);
+    }
+
+    /* Primary Slate-Azure Action Button */
+    .btn-primary-slate {
+      background: linear-gradient(135deg, #1E293B 0%, #334155 52%, #0284C7 100%);
+      color: #FFFFFF;
+      box-shadow:
+        0 12px 26px -6px rgba(15, 23, 42, 0.24),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    }
+
+    .btn-primary-slate:hover {
+      filter: brightness(1.06);
+      box-shadow:
+        0 16px 32px -6px rgba(2, 132, 199, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    }
+
+    /* Micro-interaction from Voice-App-Home-Premium (.press) */
+    .press {
+      transition: transform 0.28s ease, opacity 0.28s ease, background-color 0.28s ease, color 0.28s ease, border-color 0.28s ease;
+    }
+
+    .press:active {
+      transform: scale(0.97);
+    }
+
+    /* Hide scrollbar for category chips */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    /* 2-line clamp utility */
+    .line-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Fluid Responsive Headings */
+    .hero-title {
+      font-size: clamp(1.9rem, 4.2vw, 3.25rem);
+      line-height: 1.13;
+      letter-spacing: -0.025em;
+    }
+
+    .section-title {
+      font-size: clamp(1.45rem, 2.8vw, 2.15rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
     }
   </style>
 </head>
-<body>
-  <div class="card">
-    <h1>Choker Voice Streaming</h1>
-    <p>Unduhan APK versi terbaru sedang dimulai otomatis. Jika belum berjalan, ketuk tombol di bawah:</p>
-    <a class="btn" href="https://github.com/akundnclasic35-dev/choker-releases/releases/latest/download/app-arm64-v8a-release.apk">Download Choker APK</a>
-    <a class="sub" href="https://github.com/akundnclasic35-dev/choker-releases/releases/latest/download/app-armeabi-v7a-release.apk">Versi HP Android Lama (32-bit)</a>
+<body class="choker-light-canvas min-h-screen flex flex-col selection:bg-sky-500/15 selection:text-sky-900">
+
+  <!-- Ambient Soft Sky-Blue & Blue-Slate Background Orbs -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden z-0">
+    <div class="absolute -left-24 -top-24 h-[340px] w-[340px] rounded-full bg-[#BAE6FD] opacity-45 blur-[110px]"></div>
+    <div class="absolute right-[-90px] top-[220px] h-[320px] w-[320px] rounded-full bg-[#CBD5E1] opacity-55 blur-[110px]"></div>
+    <div class="absolute bottom-[120px] left-[8%] h-[300px] w-[300px] rounded-full bg-[#E2E8F0] opacity-65 blur-[100px]"></div>
   </div>
+
+  <!-- 1. Top Sticky Glass Header -->
+  <header class="sticky top-0 z-40 border-b border-slate-300/60 bg-white/75 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Choker Brand Mark -->
+      <a href="#" class="flex items-center gap-2.5 shrink-0 group">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-br from-white via-slate-100 to-slate-200 border border-slate-300/80 flex items-center justify-center shadow-sm group-hover:border-sky-500/50 transition-colors">
+          <svg width="20" height="20" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M21.5 7.5C19.6 5.3 16.9 4 14 4C8.48 4 4 8.48 4 14C4 19.52 8.48 24 14 24C16.9 24 19.6 22.7 21.5 20.5" stroke="#0F172A" stroke-width="2.7" stroke-linecap="round" />
+            <line x1="10.5" y1="11.5" x2="10.5" y2="16.5" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" />
+            <line x1="14.5" y1="9" x2="14.5" y2="19" stroke="#1E40AF" stroke-width="2.5" stroke-linecap="round" />
+            <line x1="18.5" y1="12" x2="18.5" y2="16" stroke="#475569" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="font-extrabold tracking-tight text-lg sm:text-xl text-[#0F172A]">CHOKER</span>
+          <span id="header-version-pill" class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-200/80 text-[#334155] border border-slate-300/80">
+            v1.0.4+5
+          </span>
+        </div>
+      </a>
+
+      <!-- Navigation Links + Compact Download APK CTA -->
+      <div class="flex items-center gap-4 sm:gap-7">
+        <nav aria-label="Navigasi halaman" class="hidden md:flex items-center gap-6 text-sm font-semibold text-[#475569]">
+          <a href="#fitur" class="hover:text-[#0F172A] transition-colors">Fitur</a>
+          <a href="#tampilan-app" class="hover:text-[#0F172A] transition-colors">Tampilan App</a>
+          <a href="#cara-install" class="hover:text-[#0F172A] transition-colors">Cara Install</a>
+        </nav>
+
+        <button
+          type="button"
+          onclick="triggerApkDownload()"
+          class="press btn-primary-slate min-h-[40px] px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 shrink-0"
+        >
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Download APK</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10 flex-1">
+    <!-- 2. Hero Section (2-column on desktop, stacked cleanly on mobile/tablet) -->
+    <section id="tampilan-app" class="pt-8 pb-16 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
+        
+        <!-- Left Column: Copy, Download CTA & Metadata -->
+        <div class="lg:col-span-6 text-center lg:text-left">
+          <!-- Release Badge -->
+          <div class="glass inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold text-[#334155] mb-5 sm:mb-6">
+            <span class="w-2 h-2 rounded-full bg-[#0284C7]"></span>
+            <span id="hero-release-badge">Official Android Release • v1.0.4+5</span>
+          </div>
+
+          <!-- Bold Headline -->
+          <h1 class="hero-title font-extrabold text-[#0F172A] mb-4 sm:mb-5">
+            Ruang Suara &amp; Mabar Seru <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#1E40AF] via-[#0284C7] to-[#475569]">dalam Satu Aplikasi</span>
+          </h1>
+
+          <!-- Clean Subtitle -->
+          <p class="text-[#475569] text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-7 sm:mb-8">
+            Nikmati obrolan voice room real-time latensi rendah, putar mini-game Fruit Machine bareng teman, kirim gift animasi, dan bangun cabin couple dalam antarmuka ringan yang nyaman di mata.
+          </p>
+
+          <!-- Primary & Secondary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-3.5 mb-6">
+            <button
+              type="button"
+              onclick="triggerApkDownload()"
+              class="press btn-primary-slate min-h-[52px] px-6 sm:px-7 py-3.5 rounded-full font-bold text-sm sm:text-base flex items-center justify-center gap-2.5"
+            >
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span id="hero-cta-label">Download APK • v1.0.4+5</span>
+            </button>
+
+            <a
+              href="#cara-install"
+              class="press glass min-h-[52px] px-6 py-3.5 rounded-full text-sm font-bold text-[#0F172A] hover:text-[#0284C7] flex items-center justify-center gap-2"
+            >
+              <span>Panduan Install</span>
+              <svg class="w-4 h-4 text-[#64748B]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Clean Metadata Pills -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-2.5 text-xs font-semibold text-[#475569]">
+            <span id="meta-size-pill" class="glass inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full">
+              <svg class="w-3.5 h-3.5 text-[#0284C7]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+              </svg>
+              Ukuran 48.2 MB
+            </span>
+            <span id="meta-android-pill" class="glass inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full">
+              <svg class="w-3.5 h-3.5 text-[#1E40AF]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+              Android 8.0+
+            </span>
+            <span class="glass inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full">
+              <svg class="w-3.5 h-3.5 text-[#334155]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <polyline points="9 12 11 14 15 10" />
+              </svg>
+              Bebas Iklan
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Phone-Frame Live Preview of Voice-App-Home-Premium.html -->
+        <div class="lg:col-span-6 flex justify-center w-full">
+          <div class="relative w-full max-w-[388px]">
+            <!-- Soft Ambient Glow behind Phone Bezel -->
+            <div aria-hidden="true" class="absolute -inset-3 rounded-[46px] bg-gradient-to-b from-sky-200/60 via-slate-300/50 to-slate-400/50 blur-2xl pointer-events-none"></div>
+
+            <!-- Phone Outer Shell -->
+            <div class="relative rounded-[40px] p-2.5 bg-gradient-to-b from-white via-slate-200 to-slate-300 border border-white shadow-[0_26px_54px_-12px_rgba(15,23,42,0.16)]">
+              
+              <!-- Inner Interactive Screen (Faithful to Voice-App-Home-Premium.html in White -> Blue-Slate -> Cool Gray) -->
+              <div
+                class="relative flex h-[670px] sm:h-[700px] w-full flex-col overflow-hidden rounded-[32px] border border-slate-300/70 text-[#0F172A]"
+                style="background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 38%, #E2E8F0 78%, #CBD5E1 100%);"
+              >
+                <!-- Ambient Screen Orbs -->
+                <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+                  <div class="absolute -left-20 -top-20 h-[240px] w-[240px] rounded-full bg-[#BAE6FD] opacity-45 blur-[80px]"></div>
+                  <div class="absolute right-[-80px] top-[240px] h-[230px] w-[230px] rounded-full bg-[#CBD5E1] opacity-60 blur-[80px]"></div>
+                  <div class="absolute bottom-[140px] left-[-60px] h-[220px] w-[220px] rounded-full bg-[#E2E8F0] opacity-70 blur-[80px]"></div>
+                </div>
+
+                <!-- Top App Header & Category Chips -->
+                <div class="relative z-10 flex shrink-0 flex-col px-[14px] pt-4">
+                  <!-- Status Bar Strip -->
+                  <div class="flex items-center justify-between px-2 pb-2.5 text-[10px] font-bold text-[#475569]">
+                    <span>22:12</span>
+                    <div class="h-3.5 w-20 rounded-full bg-[#0F172A]"></div>
+                    <span class="text-[#0F172A]">5G • 100%</span>
+                  </div>
+
+                  <!-- Avatar + Greeting + Search & Bell Buttons -->
+                  <div class="flex items-center justify-between gap-2.5">
+                    <div class="flex min-w-0 items-center gap-2.5">
+                      <button
+                        type="button"
+                        aria-label="Buka profil"
+                        onclick="setMockNav('Profil')"
+                        class="press flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white bg-gradient-to-br from-[#0284C7] to-[#1E40AF] text-[15px] font-bold text-white shadow-sm"
+                      >
+                        A
+                      </button>
+                      <div class="min-w-0">
+                        <h2 class="truncate text-[19px] font-extrabold leading-[24px] tracking-[-0.02em] text-[#0F172A]">
+                          Selamat Malam
+                        </h2>
+                        <p class="truncate text-[12.5px] leading-4 text-[#475569]">
+                          Mau dengerin apa?
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="flex shrink-0 items-center gap-2">
+                      <!-- Working Search Toggle -->
+                      <button
+                        id="mock-search-toggle"
+                        type="button"
+                        aria-label="Buka pencarian"
+                        aria-expanded="false"
+                        onclick="toggleMockSearch()"
+                        class="glass press flex h-10 w-10 items-center justify-center rounded-full text-[#0F172A]"
+                      >
+                        <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                          <circle cx="11" cy="11" r="8" />
+                          <path d="m21 21-4.3-4.3" />
+                        </svg>
+                      </button>
+
+                      <!-- Notification Bell Toggle -->
+                      <button
+                        type="button"
+                        aria-label="Notifikasi"
+                        onclick="toggleMockNotif()"
+                        class="glass press flex h-10 w-10 items-center justify-center rounded-full text-[#0F172A]"
+                      >
+                        <span class="relative">
+                          <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M10.268 21a2 2 0 0 0 3.464 0" />
+                            <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" />
+                          </svg>
+                          <span id="mock-notif-dot" class="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full border border-white bg-[#EF4444]"></span>
+                        </span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Floating Search Bar (Hidden until toggled) -->
+                  <div id="mock-search-bar" class="hidden absolute inset-x-[14px] top-[82px] z-30">
+                    <label class="glass flex h-11 items-center gap-2.5 rounded-full bg-white/95 px-3.5 shadow-xl shadow-slate-900/10">
+                      <svg class="w-4 h-4 shrink-0 text-[#64748B]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.3-4.3" />
+                      </svg>
+                      <input
+                        id="mock-search-input"
+                        type="text"
+                        oninput="handleMockSearch(this.value)"
+                        placeholder="Cari room, host..."
+                        aria-label="Cari room, host..."
+                        class="min-w-0 flex-1 bg-transparent text-[13px] font-medium text-[#0F172A] placeholder:text-[#64748B] focus:outline-none"
+                      />
+                      <button
+                        type="button"
+                        aria-label="Tutup pencarian"
+                        onclick="closeMockSearch()"
+                        class="press flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-200/80 text-[#334155]"
+                      >
+                        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                          <path d="M18 6 6 18" />
+                          <path d="m6 6 12 12" />
+                        </svg>
+                      </button>
+                    </label>
+                  </div>
+
+                  <!-- Horizontal Scrollable Category Chips -->
+                  <nav id="mock-category-chips" aria-label="Kategori room" class="no-scrollbar -mx-[14px] mt-4 flex gap-2 overflow-x-auto px-[14px] pb-2.5">
+                    <!-- Rendered dynamically via JS -->
+                  </nav>
+                </div>
+
+                <!-- Scrollable Feed inside Phone Screen -->
+                <div class="relative z-10 min-h-0 flex-1 overflow-y-auto no-scrollbar">
+                  <div class="flex flex-col px-[14px] pb-[92px]">
+                    
+                    <!-- Featured Banner Card ("Obrolan Malam yang Bikin Lupa Waktu") -->
+                    <section aria-label="Pilihan malam ini" class="mt-2">
+                      <div
+                        class="relative overflow-hidden rounded-[26px] border border-slate-300/80 p-4 shadow-lg shadow-slate-900/5"
+                        style="background: linear-gradient(125deg, #FFFFFF 0%, #E0F2FE 48%, #CBD5E1 100%);"
+                      >
+                        <div aria-hidden="true" class="absolute -right-12 -top-16 h-44 w-44 rounded-full bg-[#38BDF8] opacity-25 blur-[50px]"></div>
+                        <div class="relative flex flex-col">
+                          <div class="flex items-center gap-2">
+                            <span class="flex h-5 items-center gap-1.5 rounded-full border border-slate-300/80 bg-white/80 px-2.5 text-[9.5px] font-extrabold tracking-[0.08em] text-[#0F172A]">
+                              <span class="h-1.5 w-1.5 rounded-full bg-[#EF4444]"></span> LIVE
+                            </span>
+                            <span class="text-[11px] font-semibold text-[#475569]">Pilihan malam ini</span>
+                          </div>
+
+                          <h3 class="line-2 mt-2.5 max-w-[250px] text-[16px] font-extrabold leading-[22px] text-[#0F172A]">
+                            Obrolan Malam yang Bikin Lupa Waktu
+                          </h3>
+                          <p class="mt-1.5 text-[11.5px] font-medium text-[#475569]">
+                            Hosted by Aurelia • 1.2K mendengarkan
+                          </p>
+
+                          <div class="mt-3.5 flex items-center justify-between gap-2">
+                            <button
+                              id="featured-join-btn"
+                              type="button"
+                              onclick="toggleFeaturedListen()"
+                              class="press flex h-9 items-center gap-1.5 rounded-full bg-[#0F172A] px-3.5 text-[12px] font-bold text-white shadow-sm"
+                            >
+                              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                                <polygon points="6 3 20 12 6 21 6 3" />
+                              </svg>
+                              <span id="featured-join-text">Masuk Room</span>
+                            </button>
+
+                            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-slate-300/80 bg-white/75 text-[#0284C7]">
+                              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+                              </svg>
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </section>
+
+                    <!-- LIVE Sekarang Section Header -->
+                    <section aria-label="Room LIVE Sekarang" class="mt-4">
+                      <div class="flex items-end justify-between gap-2 mb-3">
+                        <h3 class="text-[15px] font-extrabold text-[#0F172A]">LIVE Sekarang</h3>
+                        <span class="text-[12px] font-semibold text-[#64748B]">128 room</span>
+                      </div>
+
+                      <!-- Interactive Room Cards Container -->
+                      <div id="mock-rooms-container" class="flex flex-col gap-3.5">
+                        <!-- Rendered dynamically via JS -->
+                      </div>
+                    </section>
+
+                  </div>
+                </div>
+
+                <!-- Floating Bottom Pill Navigation Bar with Raised Center "+" Button -->
+                <nav aria-label="Navigasi aplikasi" class="absolute bottom-3 left-1/2 z-20 w-[calc(100%-24px)] -translate-x-1/2">
+                  <div id="mock-bottom-nav" class="glass flex h-[60px] items-center justify-between rounded-full bg-white/88 px-3">
+                    <!-- Rendered dynamically via JS -->
+                  </div>
+                </nav>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. Feature Highlights Grid (1 -> 2 -> 3 Columns, rounded-[24px] frosted glass anatomy) -->
+    <section id="fitur" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-300/60">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-2xl mb-10 sm:mb-12">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-[#0284C7] mb-2">
+            Ekosistem Sosial Choker
+          </span>
+          <h2 class="section-title font-extrabold text-[#0F172A]">
+            Dirancang untuk Obrolan Hangat &amp; Hiburan Interaktif
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <!-- Card 1: Voice Room Real-Time -->
+          <article class="glass glass-card-hover rounded-[24px] p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-50 to-slate-100 border border-slate-300/80 flex items-center justify-center text-[#0284C7] mb-5 shadow-xs">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                  <line x1="12" x2="12" y1="19" y2="22" />
+                </svg>
+              </div>
+              <h3 class="font-extrabold text-lg text-[#0F172A] mb-2">Voice Room Real-Time</h3>
+              <p class="text-sm text-[#475569] leading-relaxed mb-5">
+                Audio latensi rendah dengan kejernihan tinggi untuk ngobrol santai, akustik malam, hingga mabar. Dilengkapi kursi speaker interaktif dan bingkai avatar 8-tier.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-300/60 flex items-center justify-between text-xs font-bold text-[#334155]">
+              <span>Low-Latency Engine</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-200/80 text-[#0F172A]">8-Tier Frames</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Mini-Game Fruit Machine & Gift Gallery -->
+          <article class="glass glass-card-hover rounded-[24px] p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-50 to-slate-100 border border-slate-300/80 flex items-center justify-center text-[#1E40AF] mb-5 shadow-xs">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="8" width="18" height="4" rx="1" />
+                  <path d="M12 8v13" />
+                  <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" />
+                  <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5" />
+                </svg>
+              </div>
+              <h3 class="font-extrabold text-lg text-[#0F172A] mb-2">Mini-Game Fruit Machine &amp; Gift</h3>
+              <p class="text-sm text-[#475569] leading-relaxed mb-5">
+                Putar mini-game Fruit Machine langsung di dalam room tanpa meninggalkan obrolan, serta ekspresikan dukungan lewat galeri gift beranimasi halus.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-300/60 flex items-center justify-between text-xs font-bold text-[#334155]">
+              <span>In-Room Entertainment</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-200/80 text-[#0F172A]">Animated Gifts</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Couple & Cabin System -->
+          <article class="glass glass-card-hover rounded-[24px] p-6 flex flex-col justify-between md:col-span-2 lg:col-span-1">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-slate-100 to-slate-200 border border-slate-300/80 flex items-center justify-center text-[#334155] mb-5 shadow-xs">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <h3 class="font-extrabold text-lg text-[#0F172A] mb-2">Couple &amp; Cabin System</h3>
+              <p class="text-sm text-[#475569] leading-relaxed mb-5">
+                Buka ruang cabin privat eksklusif, pamerkan badge ikatan couple spesial bersama partner favoritmu, dan kumpulkan milestone sosial bersama.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-300/60 flex items-center justify-between text-xs font-bold text-[#334155]">
+              <span>Private Cabin Slots</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-200/80 text-[#0F172A]">Custom Badges</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Simple 3-Step APK Installation Guide & Version Info Card -->
+    <section id="cara-install" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-300/60">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-2xl mb-10 sm:mb-12">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-[#0284C7] mb-2">
+            Instalasi Mudah
+          </span>
+          <h2 class="section-title font-extrabold text-[#0F172A]">
+            Cara Install Choker APK di Android
+          </h2>
+        </div>
+
+        <!-- 3-Step Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 mb-8">
+          <!-- Step 1 -->
+          <div class="glass rounded-[24px] p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-9 h-9 rounded-full bg-[#0F172A] text-white font-extrabold text-sm flex items-center justify-center">
+                1
+              </span>
+              <span class="text-xs font-mono font-semibold text-[#64748B]">Step 01</span>
+            </div>
+            <h3 class="font-extrabold text-base sm:text-lg text-[#0F172A] mb-2">Unduh File Choker APK</h3>
+            <p class="text-sm text-[#475569] leading-relaxed">
+              Ketuk tombol <strong class="text-[#0F172A]">Download APK</strong> di atas untuk menyimpan file installer <code id="step-filename" class="font-mono text-xs bg-white/90 border border-slate-300/80 px-1.5 py-0.5 rounded text-[#0284C7]">choker-v1.0.4+5.apk</code> ke perangkat Android kamu.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="glass rounded-[24px] p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-9 h-9 rounded-full bg-[#334155] text-white font-extrabold text-sm flex items-center justify-center">
+                2
+              </span>
+              <span class="text-xs font-mono font-semibold text-[#64748B]">Step 02</span>
+            </div>
+            <h3 class="font-extrabold text-base sm:text-lg text-[#0F172A] mb-2">Izinkan Sumber Tidak Dikenal</h3>
+            <p class="text-sm text-[#475569] leading-relaxed">
+              Buka file APK dari notifikasi unduhan atau File Manager, lalu aktifkan izin <strong class="text-[#0F172A]">"Izinkan dari sumber ini"</strong> pada pengaturan browser jika diminta sistem.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="glass rounded-[24px] p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-9 h-9 rounded-full bg-[#0284C7] text-white font-extrabold text-sm flex items-center justify-center">
+                3
+              </span>
+              <span class="text-xs font-mono font-semibold text-[#64748B]">Step 03</span>
+            </div>
+            <h3 class="font-extrabold text-base sm:text-lg text-[#0F172A] mb-2">Install &amp; Langsung Masuk Room</h3>
+            <p class="text-sm text-[#475569] leading-relaxed">
+              Tekan <strong class="text-[#0F172A]">Install</strong>, tunggu proses pemasangan selesai dalam hitungan detik, lalu buka aplikasi Choker dan gabung ke room favoritmu.
+            </p>
+          </div>
+        </div>
+
+        <!-- Copyable Package & SHA-256 Verification Info Card -->
+        <div class="glass rounded-[24px] p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-1.5 min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-200/90 text-[#0F172A]">
+                Package Verification
+              </span>
+              <span id="info-updated-at" class="text-xs font-semibold text-[#64748B]">
+                Diperbarui: Desember 2026
+              </span>
+            </div>
+            <div class="text-xs sm:text-sm text-[#334155] flex flex-wrap items-center gap-x-4 gap-y-1">
+              <span>Package ID: <strong id="info-package-id" class="font-mono text-[#0F172A]">com.choker.app</strong></span>
+              <span class="truncate max-w-full">SHA-256: <code id="info-sha256" class="font-mono text-xs text-[#475569]">9f84c2a1b7e04d6c88a12f5e39b0d4c7...e81a4b20</code></span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+            <button
+              type="button"
+              onclick="copyPackageInfo()"
+              class="press min-h-[42px] px-4 py-2 rounded-full bg-white/90 hover:bg-white border border-slate-300 text-xs font-bold text-[#0F172A] inline-flex items-center gap-1.5 shadow-xs"
+            >
+              <svg class="w-3.5 h-3.5 text-[#0284C7]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span id="copy-info-label">Salin Info Build</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="triggerApkDownload()"
+              class="press btn-primary-slate min-h-[42px] px-5 py-2 rounded-full text-xs font-bold inline-flex items-center gap-1.5"
+            >
+              <span>Download Sekarang</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Minimal Footer -->
+  <footer class="relative z-10 border-t border-slate-300/70 bg-white/75 backdrop-blur-lg py-7 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#475569]">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+        <span class="font-extrabold text-[#0F172A] tracking-tight">CHOKER</span>
+        <span class="text-slate-300">•</span>
+        <span id="footer-package-id" class="font-mono font-semibold text-[#334155]">com.choker.app</span>
+        <span class="text-slate-300">•</span>
+        <span>&copy; 2026 Choker App</span>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <button
+          type="button"
+          onclick="triggerApkDownload()"
+          class="font-bold text-[#0284C7] hover:text-[#1E40AF] transition-colors inline-flex items-center gap-1"
+        >
+          <span>Download APK Terbaru</span>
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Download Status & Direct Link Modal (No alert() used) -->
+  <div
+    id="download-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/40 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-heading"
+  >
+    <div class="bg-white/95 backdrop-blur-xl w-full max-w-md rounded-[28px] p-6 sm:p-7 border border-slate-300 shadow-2xl relative">
+      <button
+        type="button"
+        onclick="closeDownloadModal()"
+        aria-label="Tutup modal download"
+        class="press absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-200/80 hover:bg-slate-300/80 flex items-center justify-center text-[#334155]"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+
+      <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-50 to-slate-200 border border-slate-300 flex items-center justify-center text-[#0284C7] mb-4">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </div>
+
+      <h3 id="modal-heading" class="font-extrabold text-xl text-[#0F172A] mb-1.5">
+        Mengunduh Choker APK
+      </h3>
+      <p class="text-sm text-[#475569] leading-relaxed mb-5">
+        Paket <code id="modal-apk-name" class="font-mono text-xs font-bold text-[#0284C7] bg-slate-100 border border-slate-200 px-1.5 py-0.5 rounded">choker-v1.0.4+5.apk</code> siap dipasang. Jika unduhan tidak berjalan otomatis, gunakan tautan direct di bawah ini.
+      </p>
+
+      <div class="space-y-2.5">
+        <a
+          id="modal-direct-anchor"
+          href="https://github.com/akundnclasic35-dev"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="press btn-primary-slate min-h-[48px] w-full py-3 px-5 rounded-full font-bold text-sm flex items-center justify-center gap-2"
+        >
+          <span>Buka Tautan Download APK</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          onclick="copyApkUrl()"
+          class="press min-h-[44px] w-full py-2.5 px-4 rounded-full bg-slate-100 hover:bg-slate-200/80 border border-slate-300/80 text-xs font-bold text-[#334155] flex items-center justify-center gap-2"
+        >
+          <span id="modal-copy-url-text">Salin URL Download</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Centralized Configuration & Interactive Mockup Script -->
   <script>
-    window.location.replace("https://github.com/akundnclasic35-dev/choker-releases/releases/latest/download/app-arm64-v8a-release.apk");
+    /**
+     * =========================================================================
+     * CHOKER_CONFIG
+     * Ubah nilai di objek ini setiap kali kamu merilis versi APK terbaru:
+     * =========================================================================
+     */
+    const CHOKER_CONFIG = {
+      appName: "Choker",
+      packageId: "com.choker.app",
+      version: "v1.0.5-b6",
+      fileSize: "84.1 MB",
+      minAndroid: "Android 8.0+",
+      updatedAt: "Desember 2026",
+      apkFileName: "chokervoicestream_arm64-v8a-release.apk",
+      apkUrl: "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.5-b6/chokervoicestream_arm64-v8a-release.apk",
+      sha256: "9af2e15ee4fbf9bc642629bdfa2490407812db03e9e53d42b1b87d03cfaa9897"
+    };
+
+    // Data room untuk preview interaktif (diadaptasi dari Voice-App-Home-Premium.html)
+    const MOCK_ROOMS = [
+      {
+        id: 1,
+        title: "Cerita Malam: Kota Tak Pernah Tidur",
+        host: "Raka Pradana",
+        hostInitial: "R",
+        hostColor: "#0284C7",
+        listeners: "1,8 rb",
+        duration: "02:14",
+        tag: "Cerita",
+        category: "Ngobrol",
+        icon: "mic",
+        cover: "linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 52%, #CBD5E1 100%)",
+        inRoom: "+128 di room",
+        speakers: ["#0284C7", "#1E40AF", "#334155", "#0EA5E9", "#475569"],
+        micCount: "24",
+        giftCount: "18",
+        chatCount: "42"
+      },
+      {
+        id: 2,
+        title: "Lo-Fi & Hujan: Teman Kerja Malam",
+        host: "Salsabila",
+        hostInitial: "S",
+        hostColor: "#1E40AF",
+        listeners: "2,4 rb",
+        duration: "01:48",
+        tag: "Musik",
+        category: "Musik",
+        icon: "music",
+        cover: "linear-gradient(135deg, #DBEAFE 0%, #E2E8F0 52%, #CBD5E1 100%)",
+        inRoom: "+214 di room",
+        speakers: ["#1E40AF", "#0284C7", "#475569", "#38BDF8", "#334155"],
+        micCount: "31",
+        giftCount: "27",
+        chatCount: "86"
+      },
+      {
+        id: 3,
+        title: "Mabar Santai, Ngobrol Seru",
+        host: "Dimas & Tim",
+        hostInitial: "D",
+        hostColor: "#334155",
+        listeners: "964",
+        duration: "03:02",
+        tag: "Game",
+        category: "Game",
+        icon: "game",
+        cover: "linear-gradient(135deg, #F1F5F9 0%, #CBD5E1 52%, #BAE6FD 100%)",
+        inRoom: "+96 di room",
+        speakers: ["#334155", "#0284C7", "#1E40AF", "#64748B", "#0EA5E9"],
+        micCount: "18",
+        giftCount: "12",
+        chatCount: "35"
+      },
+      {
+        id: 4,
+        title: "Ruang Curhat: Cerita Belum Selesai",
+        host: "Nadia Putri",
+        hostInitial: "N",
+        hostColor: "#0284C7",
+        listeners: "1,2 rb",
+        duration: "01:12",
+        tag: "Curhat",
+        category: "Curhat",
+        icon: "mic",
+        cover: "linear-gradient(135deg, #E2E8F0 0%, #E0F2FE 55%, #CBD5E1 100%)",
+        inRoom: "+142 di room",
+        speakers: ["#0284C7", "#334155", "#1E40AF", "#0EA5E9", "#475569"],
+        micCount: "21",
+        giftCount: "15",
+        chatCount: "58"
+      },
+      {
+        id: 5,
+        title: "Podcast Malam: Cerita di Balik Lagu",
+        host: "Kirana & Bara",
+        hostInitial: "K",
+        hostColor: "#1E40AF",
+        listeners: "1,5 rb",
+        duration: "01:36",
+        tag: "Podcast",
+        category: "Podcast",
+        icon: "mic",
+        cover: "linear-gradient(135deg, #F8FAFC 0%, #BAE6FD 52%, #CBD5E1 100%)",
+        inRoom: "+168 di room",
+        speakers: ["#1E40AF", "#0284C7", "#334155", "#64748B", "#0EA5E9"],
+        micCount: "27",
+        giftCount: "19",
+        chatCount: "64"
+      }
+    ];
+
+    const MOCK_CATEGORIES = ["Semua", "Ngobrol", "Musik", "Game", "Podcast", "Curhat"];
+    const MOCK_NAV_ITEMS = ["Beranda", "Jelajah", "Buat", "Pesan", "Profil"];
+
+    // State untuk interactive mockup
+    let selectedCategory = "Semua";
+    let searchQuery = "";
+    let isSearchOpen = false;
+    let activeNav = "Beranda";
+    let joinedRooms = [];
+    let isFeaturedListening = false;
+    let isNotifActive = true;
+
+    // Inisialisasi halaman saat DOM siap
+    document.addEventListener("DOMContentLoaded", () => {
+      applyChokerConfig();
+      renderMockCategories();
+      renderMockRooms();
+      renderMockBottomNav();
+    });
+
+    function applyChokerConfig() {
+      const { version, fileSize, minAndroid, updatedAt, apkFileName, apkUrl, packageId, sha256 } = CHOKER_CONFIG;
+      document.getElementById("header-version-pill").textContent = version;
+      document.getElementById("hero-release-badge").textContent = `Official Android Release • ${version}`;
+      document.getElementById("hero-cta-label").textContent = `Download APK • ${version}`;
+      document.getElementById("meta-size-pill").lastChild.textContent = ` Ukuran ${fileSize}`;
+      document.getElementById("meta-android-pill").lastChild.textContent = ` ${minAndroid}`;
+      document.getElementById("step-filename").textContent = apkFileName;
+      document.getElementById("info-updated-at").textContent = `Diperbarui: ${updatedAt}`;
+      document.getElementById("info-package-id").textContent = packageId;
+      document.getElementById("info-sha256").textContent = `${sha256.slice(0, 28)}...${sha256.slice(-8)}`;
+      document.getElementById("footer-package-id").textContent = packageId;
+      document.getElementById("modal-apk-name").textContent = apkFileName;
+      document.getElementById("modal-direct-anchor").href = apkUrl;
+    }
+
+    function getCoverIconSvg(kind) {
+      if (kind === "music") {
+        return `<svg class="w-7 h-7 text-[#1E40AF]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="18" r="4"/><path d="M12 18V2l7 4"/></svg>`;
+      }
+      if (kind === "game") {
+        return `<svg class="w-7 h-7 text-[#334155]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>`;
+      }
+      return `<svg class="w-7 h-7 text-[#0284C7]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>`;
+    }
+
+    function renderMockCategories() {
+      const container = document.getElementById("mock-category-chips");
+      container.innerHTML = MOCK_CATEGORIES.map((cat) => {
+        const active = cat === selectedCategory;
+        return `
+          <button
+            type="button"
+            onclick="selectMockCategory('${cat}')"
+            class="press h-8 shrink-0 rounded-full px-3.5 text-[12px] font-bold ${
+              active
+                ? "bg-[#0F172A] text-white shadow-sm"
+                : "glass bg-white/80 text-[#334155] hover:text-[#0F172A]"
+            }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectMockCategory(cat) {
+      selectedCategory = cat;
+      renderMockCategories();
+      renderMockRooms();
+    }
+
+    function toggleMockSearch() {
+      isSearchOpen = !isSearchOpen;
+      const bar = document.getElementById("mock-search-bar");
+      const btn = document.getElementById("mock-search-toggle");
+      const input = document.getElementById("mock-search-input");
+
+      btn.setAttribute("aria-expanded", String(isSearchOpen));
+      if (isSearchOpen) {
+        bar.classList.remove("hidden");
+        btn.classList.add("bg-[#0F172A]", "text-white");
+        setTimeout(() => input.focus(), 50);
+      } else {
+        closeMockSearch();
+      }
+    }
+
+    function closeMockSearch() {
+      isSearchOpen = false;
+      searchQuery = "";
+      const bar = document.getElementById("mock-search-bar");
+      const btn = document.getElementById("mock-search-toggle");
+      const input = document.getElementById("mock-search-input");
+      bar.classList.add("hidden");
+      btn.classList.remove("bg-[#0F172A]", "text-white");
+      btn.setAttribute("aria-expanded", "false");
+      input.value = "";
+      renderMockRooms();
+    }
+
+    function handleMockSearch(val) {
+      searchQuery = val.trim().toLowerCase();
+      renderMockRooms();
+    }
+
+    function toggleMockNotif() {
+      isNotifActive = !isNotifActive;
+      const dot = document.getElementById("mock-notif-dot");
+      dot.classList.toggle("hidden", !isNotifActive);
+    }
+
+    function toggleFeaturedListen() {
+      isFeaturedListening = !isFeaturedListening;
+      const btn = document.getElementById("featured-join-btn");
+      const label = document.getElementById("featured-join-text");
+      if (isFeaturedListening) {
+        btn.classList.remove("bg-[#0F172A]");
+        btn.classList.add("bg-[#0284C7]");
+        label.textContent = "Sedang Mendengarkan";
+      } else {
+        btn.classList.remove("bg-[#0284C7]");
+        btn.classList.add("bg-[#0F172A]");
+        label.textContent = "Masuk Room";
+      }
+    }
+
+    function toggleJoinRoom(roomId) {
+      if (joinedRooms.includes(roomId)) {
+        joinedRooms = joinedRooms.filter((id) => id !== roomId);
+      } else {
+        joinedRooms.push(roomId);
+      }
+      renderMockRooms();
+    }
+
+    function renderMockRooms() {
+      const container = document.getElementById("mock-rooms-container");
+      const filtered = MOCK_ROOMS.filter((room) => {
+        const matchCat = selectedCategory === "Semua" || room.category === selectedCategory;
+        const matchText =
+          !searchQuery ||
+          `${room.title} ${room.host} ${room.tag}`.toLowerCase().includes(searchQuery);
+        return matchCat && matchText;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="glass rounded-[22px] p-5 text-center">
+            <p class="text-xs font-bold text-[#334155]">Tidak ada room yang cocok.</p>
+            <button
+              type="button"
+              onclick="selectMockCategory('Semua'); closeMockSearch();"
+              class="mt-2 text-xs font-extrabold text-[#0284C7]"
+            >
+              Tampilkan semua room
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map((room) => {
+        const isJoined = joinedRooms.includes(room.id);
+        const speakersHtml = room.speakers.map((bg, idx) => `
+          <span
+            aria-hidden="true"
+            class="flex h-6 w-6 items-center justify-center rounded-full border-2 border-white text-[9px] font-extrabold text-white shadow-xs ${idx > 0 ? "-ml-1.5" : ""}"
+            style="background:${bg}"
+          >
+            ${String.fromCharCode(65 + idx)}
+          </span>
+        `).join("");
+
+        return `
+          <article class="glass w-full overflow-hidden rounded-[22px] p-3 text-left">
+            <!-- Cover Banner -->
+            <div class="relative flex h-[126px] w-full items-center justify-center overflow-hidden rounded-[16px]" style="background:${room.cover}">
+              <div class="w-12 h-12 rounded-2xl bg-white/80 backdrop-blur-md border border-white flex items-center justify-center shadow-sm">
+                ${getCoverIconSvg(room.icon)}
+              </div>
+
+              <!-- Top LIVE & Duration Pills -->
+              <div class="absolute inset-x-0 top-0 flex items-start justify-between gap-2 p-2.5">
+                <span class="flex h-[20px] items-center gap-1.5 rounded-full bg-[#EF4444] px-2 text-[8.5px] font-extrabold tracking-[0.08em] text-white shadow-xs">
+                  <span class="h-1.5 w-1.5 rounded-full bg-white"></span> LIVE
+                </span>
+                <span class="flex h-[22px] items-center gap-1 rounded-full border border-white/80 bg-white/85 px-2 text-[10px] font-bold text-[#0F172A] backdrop-blur-md">
+                  <svg class="w-3 h-3 text-[#475569]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16.5 12"/>
+                  </svg>
+                  ${room.duration}
+                </span>
+              </div>
+
+              <!-- Bottom Listener Bar -->
+              <div class="absolute inset-x-2.5 bottom-2.5 flex items-center justify-between gap-2 rounded-full border border-white/80 bg-white/85 py-1 pl-2.5 pr-1.5 backdrop-blur-md">
+                <span class="flex min-w-0 items-center gap-1 text-[10.5px] font-bold text-[#0F172A]">
+                  <svg class="w-3 h-3 shrink-0 text-[#0284C7]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                  </svg>
+                  <span class="truncate">${room.listeners} mendengarkan</span>
+                </span>
+                <span class="shrink-0 rounded-full bg-slate-200/90 px-2 py-0.5 text-[9.5px] font-extrabold text-[#334155]">
+                  ${room.category}
+                </span>
+              </div>
+            </div>
+
+            <!-- Room Info Body -->
+            <div class="pt-3">
+              <h4 class="line-2 text-[14.5px] font-extrabold leading-[20px] text-[#0F172A]">
+                ${room.title}
+              </h4>
+
+              <!-- Verified Host Row -->
+              <div class="mt-2 flex items-center gap-1.5">
+                <span
+                  aria-hidden="true"
+                  class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-white text-[11px] font-bold text-white"
+                  style="background:${room.hostColor}"
+                >
+                  ${room.hostInitial}
+                </span>
+                <span class="min-w-0 truncate text-[12px] font-bold text-[#0F172A]">${room.host}</span>
+                <svg class="w-3.5 h-3.5 shrink-0 text-[#0284C7]" viewBox="0 0 24 24" fill="currentColor" aria-label="Terverifikasi">
+                  <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/>
+                  <path d="m9 12 2 2 4-4" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="shrink-0 text-[10.5px] font-medium text-[#64748B]">• Host</span>
+              </div>
+
+              <!-- Overlapping 5-Speaker Avatars -->
+              <div class="mt-2.5 flex items-center gap-2">
+                <span class="flex shrink-0 items-center">${speakersHtml}</span>
+                <span class="text-[11px] text-[#475569]">
+                  5 speaker • <strong class="font-bold text-[#0F172A]">${room.inRoom}</strong>
+                </span>
+              </div>
+
+              <!-- Counters & Gabung Toggle Button -->
+              <div class="mt-3 flex items-end justify-between gap-2 border-t border-slate-300/60 pt-2.5">
+                <div class="min-w-0">
+                  <span class="inline-flex rounded-full border border-slate-300/80 bg-white/80 px-2 py-0.5 text-[10px] font-bold text-[#334155]">
+                    ${room.tag}
+                  </span>
+                  <div class="mt-1.5 flex items-center gap-2.5 text-[11px] font-semibold text-[#475569]">
+                    <span class="flex items-center gap-1">
+                      <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+                      ${room.micCount}
+                    </span>
+                    <span class="flex items-center gap-1">
+                      <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/></svg>
+                      ${room.giftCount}
+                    </span>
+                    <span class="flex items-center gap-1">
+                      <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                      ${room.chatCount}
+                    </span>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  onclick="toggleJoinRoom(${room.id})"
+                  aria-pressed="${isJoined}"
+                  class="press h-9 w-[74px] shrink-0 rounded-full text-[12px] font-extrabold ${
+                    isJoined
+                      ? "border border-slate-300 bg-slate-200/90 text-[#0F172A]"
+                      : "bg-[#0F172A] text-white shadow-xs"
+                  }"
+                >
+                  ${isJoined ? "Masuk" : "Gabung"}
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function setMockNav(label) {
+      activeNav = label;
+      renderMockBottomNav();
+    }
+
+    function getNavIconSvg(label, isActive) {
+      const sw = isActive ? "2.3" : "1.8";
+      switch (label) {
+        case "Beranda":
+          return `<svg class="w-[19px] h-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>`;
+        case "Jelajah":
+          return `<svg class="w-[19px] h-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/><circle cx="12" cy="12" r="10"/></svg>`;
+        case "Pesan":
+          return `<svg class="w-[19px] h-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>`;
+        default:
+          return `<svg class="w-[19px] h-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`;
+      }
+    }
+
+    function renderMockBottomNav() {
+      const container = document.getElementById("mock-bottom-nav");
+      container.innerHTML = MOCK_NAV_ITEMS.map((label) => {
+        if (label === "Buat") {
+          return `
+            <button
+              type="button"
+              onclick="setMockNav('Buat')"
+              aria-label="Buat room"
+              class="press -mt-7 flex h-[48px] w-[48px] items-center justify-center rounded-full bg-[#0F172A] text-white shadow-lg shadow-slate-900/25 border-2 border-white"
+            >
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                <path d="M5 12h14"/><path d="M12 5v14"/>
+              </svg>
+            </button>
+          `;
+        }
+        const isActive = activeNav === label;
+        return `
+          <button
+            type="button"
+            onclick="setMockNav('${label}')"
+            class="press flex w-[52px] flex-col items-center gap-0.5 ${
+              isActive ? "text-[#0F172A]" : "text-[#64748B]"
+            }"
+          >
+            ${getNavIconSvg(label, isActive)}
+            <span class="text-[9.5px] font-bold leading-none">${label}</span>
+            ${isActive ? '<span class="mt-0.5 h-1 w-1 rounded-full bg-[#0284C7]"></span>' : ""}
+          </button>
+        `;
+      }).join("");
+    }
+
+    // Download APK & Modal Logic
+    function triggerApkDownload() {
+      const modal = document.getElementById("download-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+
+      if (CHOKER_CONFIG.apkUrl.toLowerCase().endsWith(".apk")) {
+        const a = document.createElement("a");
+        a.href = CHOKER_CONFIG.apkUrl;
+        a.setAttribute("download", CHOKER_CONFIG.apkFileName);
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      }
+    }
+
+    function closeDownloadModal() {
+      const modal = document.getElementById("download-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    document.getElementById("download-modal").addEventListener("click", (e) => {
+      if (e.target.id === "download-modal") closeDownloadModal();
+    });
+
+    function copyTextFallback(text, buttonLabelEl, successMsg, defaultMsg) {
+      const input = document.createElement("input");
+      input.value = text;
+      document.body.appendChild(input);
+      input.select();
+      document.execCommand("copy");
+      document.body.removeChild(input);
+
+      buttonLabelEl.textContent = successMsg;
+      setTimeout(() => {
+        buttonLabelEl.textContent = defaultMsg;
+      }, 2200);
+    }
+
+    function copyApkUrl() {
+      copyTextFallback(
+        CHOKER_CONFIG.apkUrl,
+        document.getElementById("modal-copy-url-text"),
+        "URL Download Disalin!",
+        "Salin URL Download"
+      );
+    }
+
+    function copyPackageInfo() {
+      const info = `${CHOKER_CONFIG.appName} ${CHOKER_CONFIG.version} (${CHOKER_CONFIG.packageId}) | SHA-256: ${CHOKER_CONFIG.sha256}`;
+      copyTextFallback(
+        info,
+        document.getElementById("copy-info-label"),
+        "Info Build Tersalin!",
+        "Salin Info Build"
+      );
+    }
   </script>
 </body>
 </html>
