@@ -248,6 +248,14 @@
               Android 8.0+
             </span>
             <span class="glass inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full">
+              <svg class="w-3.5 h-3.5 text-[#0284C7] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span id="meta-download-count">Memuat unduhan...</span>
+            </span>
+            <span class="glass inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full">
               <svg class="w-3.5 h-3.5 text-[#334155] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                 <polyline points="9 12 11 14 15 10" />
@@ -737,16 +745,16 @@
   </div>
 
   <script>
-    const CHOKER_CONFIG = {
+        const CHOKER_CONFIG = {
       appName: "Choker",
       packageId: "com.choker.app",
-      version: "v1.0.12-b6015",
+      version: "v1.0.12-b6016",
       fileSize: "84 MB",
       minAndroid: "Android 8.0+",
       updatedAt: "Desember 2026",
-      apkFileName: "chokervoicestream_arm64-v8a-release.apk",
-      apkUrl: "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.12-b6015/chokervoicestream_arm64-v8a-release.apk",
-      sha256: "038265f59f50db7c427145a9c417e0c9d7392bf65443dc03998126903055272f"
+      apkFileName: "Choker-v1.0.12-b6016-arm64.apk",
+      apkUrl: "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.12-b6016/Choker-v1.0.12-b6016-arm64.apk",
+      sha256: "99d6b0ac8daed7c9f4f0cd2234d3c8408f2b87339037a481353b361e4b92976a"
     };
 
     const APP_TABS = ["Semua", "Populer", "Voice", "Music"];
@@ -802,8 +810,65 @@
     let joinedRoomId = null;
     let toastTimer = null;
 
+    const GITHUB_RELEASES_API = "https://api.github.com/repos/akundnclasic35-dev/choker-releases/releases?per_page=100";
+    const DOWNLOAD_CACHE_KEY = "choker_real_downloads_v1";
+    let realDownloadTotal = null;
+    let hasCountedSessionClick = false;
+
+    function renderDownloadCounter(total) {
+      const el = document.getElementById("meta-download-count");
+      if (!el) return;
+      if (typeof total === "number" && !Number.isNaN(total)) {
+        const formatted = total.toLocaleString("id-ID");
+        el.innerHTML = `<strong class="text-[#0F172A] font-extrabold">${formatted}x</strong> diunduh`;
+      } else {
+        el.textContent = "Rilis Resmi";
+      }
+    }
+
+    async function loadRealDownloadCount() {
+      try {
+        const rawCache = localStorage.getItem(DOWNLOAD_CACHE_KEY);
+        if (rawCache) {
+          const parsed = JSON.parse(rawCache);
+          if (typeof parsed.total === "number") {
+            realDownloadTotal = parsed.total;
+            renderDownloadCounter(realDownloadTotal);
+          }
+        }
+      } catch (_) {}
+
+      try {
+        const res = await fetch(GITHUB_RELEASES_API, {
+          headers: { "Accept": "application/vnd.github+json" }
+        });
+        if (!res.ok) return;
+        const releases = await res.json();
+        if (!Array.isArray(releases)) return;
+
+        let total = 0;
+        for (const rel of releases) {
+          if (!Array.isArray(rel.assets)) continue;
+          for (const asset of rel.assets) {
+            if (typeof asset.download_count === "number" && (asset.name || "").toLowerCase().endsWith(".apk")) {
+              total += asset.download_count;
+            }
+          }
+        }
+
+        realDownloadTotal = total;
+        renderDownloadCounter(total);
+        try {
+          localStorage.setItem(DOWNLOAD_CACHE_KEY, JSON.stringify({ total, ts: Date.now() }));
+        } catch (_) {}
+      } catch (_) {
+        if (realDownloadTotal === null) renderDownloadCounter(null);
+      }
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
       applyChokerConfig();
+      loadRealDownloadCount();
       renderAppTabs();
       renderActiveRooms();
       renderBottomNav();
@@ -1075,6 +1140,11 @@
     }
 
     function triggerApkDownload() {
+      if (!hasCountedSessionClick && typeof realDownloadTotal === "number") {
+        hasCountedSessionClick = true;
+        realDownloadTotal += 1;
+        renderDownloadCounter(realDownloadTotal);
+      }
       const modal = document.getElementById("download-modal");
       modal.classList.remove("hidden");
       modal.classList.add("flex");
