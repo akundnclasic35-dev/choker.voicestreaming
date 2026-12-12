@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aturan Komunitas (Code of Rules) | Choker App</title>
+  <meta name="description" content="Pedoman Perilaku Voice Room & Sanksi Pelanggaran - Choker (com.choker.app)" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      margin: 0;
+      color: #0F172A;
+      -webkit-font-smoothing: antialiased;
+    }
+    .choker-light-canvas {
+      background:
+        radial-gradient(circle at 10% 6%, rgba(186, 230, 253, 0.48) 0%, transparent 42%),
+        radial-gradient(circle at 90% 18%, rgba(203, 213, 225, 0.55) 0%, transparent 45%),
+        linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 34%, #E2E8F0 72%, #CBD5E1 100%);
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(148, 163, 184, 0.34);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 18px 40px rgba(15, 23, 42, 0.06);
+    }
+  </style>
+</head>
+<body class="choker-light-canvas min-h-screen flex flex-col selection:bg-sky-500/15 selection:text-sky-900">
+
+  <header class="sticky top-0 z-40 border-b border-slate-300/60 bg-white/80 backdrop-blur-xl">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
+      <a href="index.html" class="flex items-center gap-2 shrink-0">
+        <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-white via-slate-100 to-slate-200 border border-slate-300/80 flex items-center justify-center shadow-2xs">
+          <svg class="w-4 h-4" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21.5 7.5C19.6 5.3 16.9 4 14 4C8.48 4 4 8.48 4 14C4 19.52 8.48 24 14 24C16.9 24 19.6 22.7 21.5 20.5" stroke="#0F172A" stroke-width="2.7" stroke-linecap="round" />
+            <line x1="10.5" y1="11.5" x2="10.5" y2="16.5" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" />
+            <line x1="14.5" y1="9" x2="14.5" y2="19" stroke="#1E40AF" stroke-width="2.5" stroke-linecap="round" />
+            <line x1="18.5" y1="12" x2="18.5" y2="16" stroke="#475569" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </div>
+        <span class="font-extrabold tracking-tight text-base sm:text-lg text-[#0F172A]">CHOKER</span>
+      </a>
+
+      <a href="index.html" class="px-3.5 py-1.5 rounded-full bg-white/90 hover:bg-white border border-slate-300 text-xs font-bold text-[#0F172A] inline-flex items-center gap-1.5 shadow-2xs transition-colors">
+        <span>&larr; Kembali ke Download</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 py-8 sm:py-12 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="flex flex-wrap items-center gap-2 mb-6">
+        <a href="privacy.html" class="px-3.5 py-1.5 rounded-full text-xs font-bold border border-slate-300/80 transition-colors bg-white/80 text-[#334155] hover:text-[#0F172A]">Privacy Policy</a>
+        <a href="terms.html" class="px-3.5 py-1.5 rounded-full text-xs font-bold border border-slate-300/80 transition-colors bg-white/80 text-[#334155] hover:text-[#0F172A]">Terms of Service</a>
+        <a href="rules.html" class="px-3.5 py-1.5 rounded-full text-xs font-bold border border-slate-300/80 transition-colors bg-[#1E293B] text-white">Code of Rules</a>
+      </div>
+
+      <article class="glass rounded-[24px] sm:rounded-[28px] p-6 sm:p-10">
+        <div class="border-b border-slate-300/60 pb-6 mb-7">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-sky-100 text-[#0284C7] mb-2.5">
+            Dokumen Resmi • com.choker.app
+          </span>
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0F172A] mb-2">Aturan Komunitas (Code of Rules)</h1>
+          <p class="text-xs sm:text-sm font-medium text-[#64748B]">Pedoman Perilaku Voice Room & Sanksi Pelanggaran • Berlaku efektif mulai 12 Desember 2026</p>
+        </div>
+
+        <div class="space-y-6 text-sm sm:text-[15px] leading-relaxed text-[#334155]">
+          <p><strong>Code of Rules (Aturan Komunitas)</strong> ini berlaku bagi seluruh pengguna <strong>Choker</strong> di dalam <em>Voice Room</em>, ruang <em>Cabin</em>, obrolan pribadi, maupun fitur <em>Moment</em> demi menjaga ruang interaksi yang aman dan nyaman.</p>
+
+<section class="space-y-2.5">
+  <h2 class="text-base sm:text-lg font-extrabold text-[#0F172A]">1. Etika di Voice Room &amp; Kursi Speaker</h2>
+  <ul class="list-disc pl-5 space-y-1.5">
+    <li><strong>Gunakan Mikrofon Secara Bijak:</strong> Dilarang mengeluarkan suara bising disengaja (<em>ear-rape</em>), rekaman provokatif, atau ujaran kebencian saat berada di kursi speaker.</li>
+    <li><strong>Hormati Wewenang Host:</strong> Pemilik room (<em>Host</em>) memiliki hak penuh menjaga ketertiban room, termasuk membisukan mikrofon peserta, menurunkan speaker ke kursi pendengar, atau mengeluarkan pengguna dari room.</li>
+    <li><strong>Anti-Spam &amp; Seat-Hopping:</strong> Dilarang berpindah-pindah kursi secara cepat berulang kali untuk mengganggu tampilan room atau membanjiri kolom komentar dengan promosi maupun tautan eksternal.</li>
+  </ul>
+</section>
+
+<section class="space-y-2.5">
+  <h2 class="text-base sm:text-lg font-extrabold text-[#0F172A]">2. Larangan Keras (Zero-Tolerance Rules)</h2>
+  <p>Tindakan berikut dilarang keras di seluruh area aplikasi Choker dan langsung berujung pada pemblokiran permanen:</p>
+  <ul class="list-disc pl-5 space-y-1.5">
+    <li><strong>Konten Pornografi &amp; Pelecehan:</strong> Mengunggah foto profil vulgar/eksplisit, melakukan pelecehan seksual secara verbal maupun teks, atau menampilkan konten dewasa.</li>
+    <li><strong>Kekerasan, Doxing &amp; Perundungan:</strong> Mengancam keselamatan fisik, menyebarkan data pribadi orang lain tanpa izin (<em>doxing</em>), menyebarkan kebencian berbasis SARA, atau melakukan <em>cyberbullying</em>.</li>
+    <li><strong>Penipuan &amp; Aktivitas Ilegal:</strong> Mengatasnamakan Admin/CS Choker, mempromosikan perjudian uang asli, narkotika, atau melakukan transaksi jual-beli akun dan saldo ilegal.</li>
+  </ul>
+</section>
+
+<section class="space-y-2.5">
+  <h2 class="text-base sm:text-lg font-extrabold text-[#0F172A]">3. Integritas Permainan &amp; Ekonomi Virtual</h2>
+  <ul class="list-disc pl-5 space-y-1.5">
+    <li>Dilarang mengeksploitasi celah sistem (<em>bug</em>) pada fitur <strong>Fruit Machine</strong>, <strong>Room Lottery</strong>, maupun <strong>Daily Tasks</strong> untuk menggandakan saldo koin atau diamond.</li>
+    <li>Dilarang menggunakan aplikasi kloning tidak resmi, emulator termodifikasi, atau alat bantu klik otomatis untuk mengakali batas klaim harian perangkat.</li>
+  </ul>
+</section>
+
+<section class="space-y-3">
+  <h2 class="text-base sm:text-lg font-extrabold text-[#0F172A]">4. Tingkatan Sanksi Pelanggaran</h2>
+  <div class="overflow-x-auto rounded-2xl border border-slate-300/80 bg-white/75">
+    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+      <thead>
+        <tr class="border-b border-slate-300/80 bg-slate-100/90 text-[#0F172A]">
+          <th class="p-3 font-extrabold">Tingkat</th>
+          <th class="p-3 font-extrabold">Jenis Pelanggaran</th>
+          <th class="p-3 font-extrabold">Tindakan Moderasi</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-200/80">
+        <tr>
+          <td class="p-3 font-bold text-[#0284C7] whitespace-nowrap">Tingkat 1 (Ringan)</td>
+          <td class="p-3">Spam komentar room, keributan ringan, atau foto profil kurang pantas.</td>
+          <td class="p-3">Peringatan sistem, penghapusan foto/konten, atau pembisuan (<em>mute</em>) sementara.</td>
+        </tr>
+        <tr>
+          <td class="p-3 font-bold text-amber-700 whitespace-nowrap">Tingkat 2 (Sedang)</td>
+          <td class="p-3">Pelanggaran berulang, ujaran kasar, atau penyalahgunaan klaim harian multi-akun.</td>
+          <td class="p-3">Suspensi fitur mic/chat selama 24 jam hingga 7 hari serta penarikan saldo pelanggaran.</td>
+        </tr>
+        <tr>
+          <td class="p-3 font-bold text-rose-700 whitespace-nowrap">Tingkat 3 (Berat)</td>
+          <td class="p-3">Pornografi, penipuan, <em>doxing</em>, modifikasi APK, atau eksploitasi server/API.</td>
+          <td class="p-3"><strong>Banned Akun Permanen</strong>, pembekuan seluruh aset virtual, dan pemblokiran perangkat.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-300/70 bg-white/75 backdrop-blur-lg py-6 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#475569]">
+      <div class="flex flex-wrap items-center justify-center gap-2">
+        <span class="font-extrabold text-[#0F172A]">CHOKER</span>
+        <span class="text-slate-300">&bull;</span>
+        <span class="font-mono font-semibold">com.choker.app</span>
+        <span class="text-slate-300">&bull;</span>
+        <span>&copy; 2026 Choker App</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4 font-semibold">
+        <a href="privacy.html" class="hover:text-[#0284C7]">Privasi</a>
+        <a href="terms.html" class="hover:text-[#0284C7]">Syarat &amp; Ketentuan</a>
+        <a href="rules.html" class="hover:text-[#0284C7]">Aturan Komunitas</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
