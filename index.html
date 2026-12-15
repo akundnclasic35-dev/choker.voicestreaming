@@ -208,10 +208,10 @@
             Nikmati obrolan voice room real-time latensi rendah, putar mini-game Fruit Machine bareng teman, kirim gift animasi, dan bangun cabin couple dalam antarmuka ringan yang nyaman di mata.
           </p>
 
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-2.5 sm:gap-3.5 mb-5 sm:mb-6">
+                              <div class="flex flex-col items-stretch max-w-md mx-auto lg:mx-0 gap-2.5 mb-5 sm:mb-6">
             <button
               type="button"
-              onclick="triggerApkDownload()"
+              onclick="triggerApkDownload('arm64')"
               class="press btn-primary-slate min-h-[48px] sm:min-h-[52px] px-5 sm:px-7 py-3 sm:py-3.5 rounded-full font-bold text-sm sm:text-base flex items-center justify-center gap-2"
             >
               <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
@@ -219,8 +219,35 @@
                 <polyline points="7 10 12 15 17 10" />
                 <line x1="12" y1="15" x2="12" y2="3" />
               </svg>
-              <span id="hero-cta-label">Download APK • v1.0.5-b6</span>
+              <span id="hero-cta-label">Download 64-bit • v1.0.18-b6044 (108 MB)</span>
             </button>
+
+            <button
+              type="button"
+              onclick="triggerApkDownload('arm32')"
+              class="press btn-primary-slate min-h-[48px] sm:min-h-[52px] px-5 sm:px-7 py-3 sm:py-3.5 rounded-full font-bold text-sm sm:text-base flex items-center justify-center gap-2"
+            >
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span id="hero-cta-arm32-label">Download 32-bit • v1.0.18-b6044 (96 MB)</span>
+            </button>
+
+            <div class="glass rounded-[22px] p-3.5 sm:p-4 text-left">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <span class="text-xs font-extrabold text-[#0F172A]">Keterangan Versi 32-bit</span>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-slate-200/80 text-[#334155] border border-slate-300/80">
+                  armeabi-v7a
+                </span>
+              </div>
+              <ul class="text-[11.5px] sm:text-xs text-[#475569] leading-relaxed space-y-1">
+                <li><strong class="text-[#0F172A]">Untuk HP apa:</strong> Android 8.0 sampai Android 11, atau HP RAM 2 - 4 GB bersistem 32-bit.</li>
+                <li><strong class="text-[#0F172A]">Kenapa pakai ini:</strong> Gunakan jika tombol utama (64-bit) gagal dipasang, proses instalasi hilang sendiri, atau muncul <em>"Aplikasi tidak terpasang"</em>.</li>
+                <li><strong class="text-[#0F172A]">Isi aplikasi:</strong> Fitur, event, dan akun sama persis dengan versi utama.</li>
+              </ul>
+            </div>
 
             <a
               href="#cara-install"
@@ -720,7 +747,7 @@
       <div class="space-y-2.5">
         <a
           id="modal-direct-anchor"
-          href="https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.17-b6028/app-arm64-v8a-release.apk"
+          href="https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.18-b6044/chokervoicestream_arm64-v8a-release.apk"
           target="_blank"
           rel="noopener noreferrer"
           class="press btn-primary-slate min-h-[48px] w-full py-3 px-5 rounded-full font-bold text-sm flex items-center justify-center gap-2"
@@ -749,13 +776,21 @@
       appName: "Choker",
       packageId: "com.choker.app",
       version: "v1.0.17-b6043",
-      fileSize: "99 MB",
+      fileSize: "96 MB",
       minAndroid: "Android 8.0+",
       updatedAt: "Desember 2026",
-      apkFileName: "Choker-v1.0.17-b6028-arm64.apk",
-      apkUrl: "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.17-b6043/chokervoicestream_arm64-v8a-release.apk",
-      sha256: "960c0f185633c72c7d91184407ab231573e1307a00c906eb341f1805b2b3f5c9"
+      apkFileName: "chokervoicestream_arm64-v8a-release.apk",
+      apkUrl: "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.18-b6044/chokervoicestream_arm64-v8a-release.apk",
+      sha256: "992a9bc63689e941f255b63dc878055991789b54ac7aee0a3702a4db51223314"
     };
+
+    const CHOKER_ARM32_CONFIG = {
+      apkFileName: "chokervoicestream_armeabi-v7a-release.apk",
+      apkUrl: "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.18-b6044/chokervoicestream_armeabi-v7a-release.apk",
+      fileSize: "96 MB",
+      sha256: "d1469a07c3b211028aa24d2de355854e593ad30b60529f8201b7456c3de9d18c"
+    };
+    let activeDownloadCfg = CHOKER_CONFIG;
 
     const APP_TABS = ["Semua", "Populer", "Voice", "Music"];
 
@@ -878,7 +913,11 @@
       const { version, fileSize, minAndroid, updatedAt, apkFileName, apkUrl, packageId, sha256 } = CHOKER_CONFIG;
       document.getElementById("header-version-pill").textContent = version;
       document.getElementById("hero-release-badge").textContent = `Official Android Release • ${version}`;
-      document.getElementById("hero-cta-label").textContent = `Download APK • ${version}`;
+      document.getElementById("hero-cta-label").textContent = `Download 64-bit • ${version} (${fileSize})`;
+      const arm32LabelEl = document.getElementById("hero-cta-arm32-label");
+      if (arm32LabelEl && typeof CHOKER_ARM32_CONFIG !== "undefined") {
+        arm32LabelEl.textContent = `Download 32-bit • ${version} (${CHOKER_ARM32_CONFIG.fileSize})`;
+      }
       document.getElementById("meta-size-pill").lastChild.textContent = ` Ukuran ${fileSize}`;
       document.getElementById("meta-android-pill").lastChild.textContent = ` ${minAndroid}`;
       document.getElementById("step-filename").textContent = apkFileName;
@@ -1139,7 +1178,11 @@
       }).join("");
     }
 
-    function triggerApkDownload() {
+    function triggerApkDownload(arch = "arm64") {
+      activeDownloadCfg = arch === "arm32" ? CHOKER_ARM32_CONFIG : CHOKER_CONFIG;
+      document.getElementById("modal-apk-name").textContent = activeDownloadCfg.apkFileName;
+      document.getElementById("modal-direct-anchor").href = activeDownloadCfg.apkUrl;
+
       if (!hasCountedSessionClick && typeof realDownloadTotal === "number") {
         hasCountedSessionClick = true;
         realDownloadTotal += 1;
@@ -1149,10 +1192,10 @@
       modal.classList.remove("hidden");
       modal.classList.add("flex");
 
-      if (CHOKER_CONFIG.apkUrl.toLowerCase().endsWith(".apk")) {
+      if (activeDownloadCfg.apkUrl.toLowerCase().endsWith(".apk")) {
         const a = document.createElement("a");
-        a.href = CHOKER_CONFIG.apkUrl;
-        a.setAttribute("download", CHOKER_CONFIG.apkFileName);
+        a.href = activeDownloadCfg.apkUrl;
+        a.setAttribute("download", activeDownloadCfg.apkFileName);
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
@@ -1183,7 +1226,7 @@
 
     function copyApkUrl() {
       copyTextFallback(
-        CHOKER_CONFIG.apkUrl,
+        activeDownloadCfg.apkUrl,
         document.getElementById("modal-copy-url-text"),
         "URL Download Disalin!",
         "Salin URL Download"
