@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Choker — Download APK Resmi (Android)</title>
+  <title>Choker â€” Download APK Resmi (Android)</title>
   <meta name="description" content="Download aplikasi Choker APK versi terbaru untuk Android (com.choker.app). Ruang voice chat real-time, mini-game Fruit Machine, galeri gift, dan sistem couple & cabin." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -197,7 +197,7 @@
         <div class="lg:col-span-6 text-center lg:text-left">
           <div class="glass inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-[11px] sm:text-xs font-bold text-[#334155] mb-4 sm:mb-6">
             <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
-            <span id="hero-release-badge">Official Android Release • v1.0.30-b6056</span>
+            <span id="hero-release-badge">Official Android Release â€¢ v1.0.30-b6056</span>
           </div>
 
           <h1 class="hero-title font-extrabold text-[#0F172A] mb-3.5 sm:mb-5">
@@ -219,7 +219,7 @@
                 <polyline points="7 10 12 15 17 10" />
                 <line x1="12" y1="15" x2="12" y2="3" />
               </svg>
-              <span id="hero-cta-label">Download APK • v1.0.30-b6056 (122.3 MB)</span>
+              <span id="hero-cta-label">Download APK â€¢ v1.0.30-b6056 (98.1 MB)</span>
             </button>
 
 
@@ -239,7 +239,7 @@
               <svg class="w-3.5 h-3.5 text-[#0284C7] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                 <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
               </svg>
-              Ukuran 122.3 MB
+              Ukuran 98.1 MB
             </span>
             <span id="meta-android-pill" class="glass inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full">
               <svg class="w-3.5 h-3.5 text-[#1E40AF] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -434,7 +434,7 @@
                     ></button>
                   </div>
 
-                  <!-- "Room Aktif [III 1 • 1]" + "1 tersedia" Header -->
+                  <!-- "Room Aktif [III 1 â€¢ 1]" + "1 tersedia" Header -->
                   <div class="mt-3 flex items-center justify-between gap-2">
                     <div class="flex items-center gap-1.5 sm:gap-2 min-w-0">
                       <h3 class="text-[14px] sm:text-[15.5px] font-extrabold text-[#1E293B] truncate">Room Aktif</h3>
@@ -749,19 +749,19 @@
         const CHOKER_CONFIG = {
       appName: "Choker",
       packageId: "com.choker.app",
-      version: "v1.0.30-b6056",
-      fileSize: "122.3 MB",
+      version: "v1.0.35-b6060",
+      fileSize: "96.5 MB",
       minAndroid: "Android 8.0+",
       updatedAt: "Desember 2026",
       apkFileName: "choker-v1.0.30-b6056.apk",
-      apkUrl: "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.30-b6056/choker-v1.0.30-b6056.apk",
-      sha256: "641cb458b5223cafb7253b83db476a24018cc454860869ffecd274fb61b4162c"
+      apkUrl: "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.35-b6060/app-release.apk",
+      sha256: "ccc7140864a92613510823e1eea3d5fb4f3682898cdc6ce1d1ae2785a97254a1"
     };
 
     const CHOKER_ARM32_CONFIG = {
       apkFileName: "choker-v1.0.30-b6056.apk",
       apkUrl: "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.30-b6056/choker-v1.0.30-b6056.apk",
-      fileSize: "122.3 MB",
+      fileSize: "98.1 MB",
       sha256: "641cb458b5223cafb7253b83db476a24018cc454860869ffecd274fb61b4162c"
     };
     let activeDownloadCfg = CHOKER_CONFIG;
@@ -886,11 +886,11 @@
     function applyChokerConfig() {
       const { version, fileSize, minAndroid, updatedAt, apkFileName, apkUrl, packageId, sha256 } = CHOKER_CONFIG;
       document.getElementById("header-version-pill").textContent = version;
-      document.getElementById("hero-release-badge").textContent = `Official Android Release • ${version}`;
-      document.getElementById("hero-cta-label").textContent = `Download APK • ${version} (${fileSize})`;
+      document.getElementById("hero-release-badge").textContent = `Official Android Release â€¢ ${version}`;
+      document.getElementById("hero-cta-label").textContent = `Download APK â€¢ ${version} (${fileSize})`;
       const arm32LabelEl = document.getElementById("hero-cta-arm32-label");
       if (arm32LabelEl && typeof CHOKER_ARM32_CONFIG !== "undefined") {
-        arm32LabelEl.textContent = `Download 32-bit • ${version} (${CHOKER_ARM32_CONFIG.fileSize})`;
+        arm32LabelEl.textContent = `Download 32-bit â€¢ ${version} (${CHOKER_ARM32_CONFIG.fileSize})`;
       }
       document.getElementById("meta-size-pill").lastChild.textContent = ` Ukuran ${fileSize}`;
       document.getElementById("meta-android-pill").lastChild.textContent = ` ${minAndroid}`;
@@ -1217,5 +1217,154 @@
       );
     }
   </script>
+<script>
+(function () {
+  const REPO = "akundnclasic35-dev/choker-releases";
+  const CACHE_KEY = "choker_gh_latest_release";
+  const CACHE_TTL = 5 * 60 * 1000; // 5 menit
+
+  function applyReleaseData(release) {
+    if (!release || !release.tag_name) return;
+    const tag = release.tag_name;
+    const assets = Array.isArray(release.assets) ? release.assets : [];
+    const apk = assets.find(a => a.name && a.name.endsWith(".apk")) || assets[0];
+    if (!apk) return;
+
+    const sizeMb = (apk.size / (1024 * 1024)).toFixed(1) + " MB";
+    const downloadUrl = apk.browser_download_url;
+    const downloads = typeof apk.download_count === "number" ? apk.download_count : null;
+
+    // Update semua tautan yang mengarah ke APK / GitHub releases
+    document.querySelectorAll('a[href*=".apk"], a[href*="releases/download"], a[href*="choker-releases"]').forEach(link => {
+      if (link.getAttribute("href") && !link.getAttribute("href").startsWith("#")) {
+        link.href = downloadUrl;
+      }
+      if (/Download APK/i.test(link.textContent) && /\d+(\.\d+)?\s*MB/i.test(link.textContent)) {
+        link.innerHTML = link.innerHTML.replace(/v\d+\.\d+\.\d+(-b\d+)?/gi, tag).replace(/\d+(\.\d+)?\s*MB/gi, sizeMb);
+      }
+    });
+
+    // Update teks versi, ukuran MB, dan jumlah unduhan di seluruh halaman
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    let node;
+    while ((node = walker.nextNode())) {
+      let txt = node.nodeValue;
+      if (!txt || !txt.trim()) continue;
+      let updated = txt
+        .replace(/v\d+\.\d+\.\d+(-b\d+)?/gi, tag)
+        .replace(/Ukuran\s+\d+(\.\d+)?\s*MB/gi, "Ukuran " + sizeMb)
+        .replace(/\(\d+(\.\d+)?\s*MB\)/gi, "(" + sizeMb + ")");
+      if (downloads !== null) {
+        updated = updated.replace(/\d+×\s*diunduh/gi, downloads + "× diunduh");
+      }
+      if (updated !== txt) {
+        node.nodeValue = updated;
+      }
+    }
+  }
+
+  async function syncLatestRelease() {
+    try {
+      const cachedRaw = localStorage.getItem(CACHE_KEY);
+      if (cachedRaw) {
+        const cached = JSON.parse(cachedRaw);
+        if (cached && (Date.now() - cached.ts < CACHE_TTL)) {
+          applyReleaseData(cached.data);
+          return;
+        }
+      }
+      const res = await fetch("https://api.github.com/repos/" + REPO + "/releases/latest", {
+        headers: { "Accept": "application/vnd.github+json" }
+      });
+      if (!res.ok) return;
+      const data = await res.json();
+      localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data }));
+      applyReleaseData(data);
+    } catch (_) {}
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", syncLatestRelease);
+  } else {
+    syncLatestRelease();
+  }
+})();
+</script>
+<script>
+(function () {
+  const REPO = "akundnclasic35-dev/choker-releases";
+  const CACHE_KEY = "choker_gh_latest_release_v2";
+  const CACHE_TTL = 2 * 60 * 1000; // 2 menit
+
+  function applyReleaseData(release) {
+    if (!release || !release.tag_name) return;
+    const tag = release.tag_name;
+    const assets = Array.isArray(release.assets) ? release.assets : [];
+    const apk = assets.find(a => a.name && a.name.endsWith(".apk")) || assets[0];
+    if (!apk) return;
+
+    const sizeMb = (apk.size / (1024 * 1024)).toFixed(1) + " MB";
+    const downloadUrl = apk.browser_download_url;
+    const downloads = typeof apk.download_count === "number" ? apk.download_count : null;
+
+    document.querySelectorAll('a[href*=".apk"], a[href*="releases/download"], a[href*="choker-releases"]').forEach(link => {
+      const href = link.getAttribute("href");
+      if (href && !href.startsWith("#")) {
+        link.href = downloadUrl;
+      }
+      if (/Download APK/i.test(link.textContent) && /\d+(\.\d+)?\s*MB/i.test(link.textContent)) {
+        link.innerHTML = link.innerHTML
+          .replace(/v\d+\.\d+\.\d+(-b\d+)?/gi, tag)
+          .replace(/\d+(\.\d+)?\s*MB/gi, sizeMb);
+      }
+    });
+
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    let node;
+    while ((node = walker.nextNode())) {
+      const txt = node.nodeValue;
+      if (!txt || !txt.trim()) continue;
+      let updated = txt
+        .replace(/v\d+\.\d+\.\d+(-b\d+)?/gi, tag)
+        .replace(/Ukuran\s+\d+(\.\d+)?\s*MB/gi, "Ukuran " + sizeMb)
+        .replace(/\(\d+(\.\d+)?\s*MB\)/gi, "(" + sizeMb + ")");
+      if (downloads !== null) {
+        updated = updated.replace(/\d+×\s*diunduh/gi, downloads + "× diunduh");
+      }
+      if (updated !== txt) {
+        node.nodeValue = updated;
+      }
+    }
+  }
+
+  async function syncLatestRelease() {
+    try {
+      const cachedRaw = localStorage.getItem(CACHE_KEY);
+      if (cachedRaw) {
+        const cached = JSON.parse(cachedRaw);
+        if (cached && (Date.now() - cached.ts < CACHE_TTL)) {
+          applyReleaseData(cached.data);
+          return;
+        }
+      }
+      const res = await fetch("https://api.github.com/repos/" + REPO + "/releases/latest", {
+        headers: { "Accept": "application/vnd.github+json" }
+      });
+      if (!res.ok) return;
+      const data = await res.json();
+      localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data }));
+      applyReleaseData(data);
+    } catch (_) {}
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", syncLatestRelease);
+  } else {
+    syncLatestRelease();
+  }
+})();
+</script>
 </body>
 </html>
+
+
