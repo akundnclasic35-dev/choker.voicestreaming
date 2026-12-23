@@ -1,7 +1,7 @@
 {
-    "version":  "v1.0.45-b6070",
-    "notes":  "Fix emoticon: hapus Positioned.fill \u0026 Material di playLottieBytes agar tidak kedip putih saat klik emot, ukuran animasi .tgs disamakan dengan Emot Party (avatar * 0.98), hapus emoticon teks lama dari seat \u0026 bottom bar, 1 tombol emot Telegram (render progresif ringan), marker komentar [tgs:id]emoji, animasi 1x putar di seat pengirim \u0026 penonton lain",
-    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.45-b6070/choker-v1.0.45-b6070.apk",
-    "assetName":  "choker-v1.0.45-b6070.apk",
-    "assetSizeBytes":  104121624
+    "version":  "v1.0.46-b6071",
+    "notes":  "Emoticon lebih ringan, perbaikan angpau, dan loading gambar gift",
+    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.46-b6071/choker-v1.0.46-b6071.apk",
+    "assetName":  "choker-v1.0.46-b6071.apk",
+    "assetSizeBytes":  104130220
 }
