@@ -1,7 +1,7 @@
 {
-    "version":  "v1.0.41-b6066",
-    "notes":  "Fix emoticon: kirim ke komentar room, animasi .tgs 1x putar di seat profil \u0026 komentar, buka panel ringan tanpa lag, room ditutup langsung hilang dari list",
-    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.41-b6066/choker-v1.0.41-b6066.apk",
-    "assetName":  "choker-v1.0.41-b6066.apk",
-    "assetSizeBytes":  104124942
+    "version":  "v1.0.42-b6067",
+    "notes":  "Fix emoticon: ukuran animasi .tgs disamakan dengan Emot Party (avatar * 0.98), hapus emoticon teks lama dari seat \u0026 bottom bar, 1 tombol emot Telegram (render progresif ringan), marker komentar [tgs:id]emoji, animasi 1x putar di seat profil \u0026 komentar, room ditutup langsung hilang dari list",
+    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.42-b6067/choker-v1.0.42-b6067.apk",
+    "assetName":  "choker-v1.0.42-b6067.apk",
+    "assetSizeBytes":  104121456
 }
