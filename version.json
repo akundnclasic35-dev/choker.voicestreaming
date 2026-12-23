@@ -1,7 +1,7 @@
 {
-    "version":  "v1.0.46-b6071",
-    "notes":  "Emoticon lebih ringan, perbaikan angpau, dan loading gambar gift",
-    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.46-b6071/choker-v1.0.46-b6071.apk",
-    "assetName":  "choker-v1.0.46-b6071.apk",
-    "assetSizeBytes":  104130220
+    "version":  "v1.0.47-b6072",
+    "notes":  "Emoticon di komentar lebih kecil, animasi tengah layar dihilangkan saat belum duduk",
+    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.47-b6072/choker-v1.0.47-b6072.apk",
+    "assetName":  "choker-v1.0.47-b6072.apk",
+    "assetSizeBytes":  104129183
 }
