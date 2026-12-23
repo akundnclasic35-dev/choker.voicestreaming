@@ -1,7 +1,7 @@
 {
-    "version":  "v1.0.47-b6072",
-    "notes":  "Emoticon di komentar lebih kecil, animasi tengah layar dihilangkan saat belum duduk",
-    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.47-b6072/choker-v1.0.47-b6072.apk",
-    "assetName":  "choker-v1.0.47-b6072.apk",
-    "assetSizeBytes":  104129183
+    "version":  "v1.0.48-b6073",
+    "notes":  "Pembaruan performa dan stabilitas untuk pengalaman penggunaan jangka panjang yang lebih lancar: optimalisasi rendering grafis, penyesuaian frame rate animasi, efisiensi memori cache gambar, peringanan efek visual pada avatar dan permainan, serta penerapan konfigurasi performa dinamis.",
+    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.48-b6073/choker-v1.0.48-b6073.apk",
+    "assetName":  "choker-v1.0.48-b6073.apk",
+    "assetSizeBytes":  104117826
 }
