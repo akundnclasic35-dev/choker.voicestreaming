@@ -1,7 +1,7 @@
 {
-    "version":  "v1.0.49-b6074",
-    "notes":  "Pembaruan Performa \u0026 Fitur Room: Menambahkan menu \u0027Hapus Cache\u0027 aman untuk membersihkan RAM dan file sementara tanpa memutus audio maupun sesi login, mengoptimalkan animasi pembukaan panel stiker/emoticon agar lebih halus tanpa lag, serta menghadirkan fitur \u0027Bagikan\u0027 undangan Live Room langsung ke DM teman.",
-    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.49-b6074/choker-v1.0.49-b6074.apk",
-    "assetName":  "choker-v1.0.49-b6074.apk",
-    "assetSizeBytes":  104131269
+    "version":  "v1.0.78-b6103",
+    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.78-b6103/choker-v1.0.78-b6103.apk",
+    "notes":  "Pembaruan Rilis:\n- Penyesuaian UI",
+    "assetName":  "choker-v1.0.78-b6103.apk",
+    "assetSizeBytes":  102735376
 }
