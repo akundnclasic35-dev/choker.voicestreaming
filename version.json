@@ -1,7 +1,7 @@
 {
-    "version":  "v1.0.81-b6106",
-    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.81-b6106/choker-v1.0.81-b6106.apk",
-    "notes":  "Pembaruan Choker: Peningkatan Stabilitas dan Sinkronisasi\n\nPerbaikan:\n- Daftar room kini lebih akurat. Room kosong yang ditinggalkan host akan ditutup.\n- Komentar di dalam room tersampaikan lebih andal.\n- Pesan pribadi dan notifikasinya kini lebih konsisten.\n- Percakapan yang pernah dihapus akan muncul kembali saat ada pesan baru.\n- Sinkronisasi kursi, anggota room, dan Mode Party ditingkatkan.\n\nPerbarui aplikasi ke versi terbaru untuk pengalaman yang lebih nyaman.",
-    "assetName":  "choker-v1.0.81-b6106.apk",
-    "assetSizeBytes":  102724928
+    "version":  "v1.0.87-b6112",
+    "downloadUrl":  "https://github.com/akundnclasic35-dev/choker-releases/releases/download/v1.0.87-b6112/choker-v1.0.87-b6112.apk",
+    "notes":  "Pembaruan Choker (wajib untuk voice room)\n\n- Sistem suara diganti, versi lama tidak bisa saling mendengar dengan versi baru\n- Perbaikan pemutaran musik di voice room\n- Perbaikan limit voice room\n\nJika gagal memasang pembaruan, unduh lewat chokervoicestreaming.pages.dev",
+    "assetName":  "choker-v1.0.87-b6112.apk",
+    "assetSizeBytes":  74093193
 }
